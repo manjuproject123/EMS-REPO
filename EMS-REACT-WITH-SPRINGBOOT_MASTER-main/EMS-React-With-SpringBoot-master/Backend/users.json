@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1784202343630",
+    "email": "test@example.com",
+    "password": "$2a$10$Bbe5Q8OMT3RfhlkJKilJg.pDcr4g5PAx0b3tqfllGB6Y6Xuafayl."
+  },
+  {
+    "id": "1784202393267",
+    "email": "test2@example.com",
+    "password": "$2a$10$o6h.1kw.UO.NnSy7lNzgQOSpqcwnwA72oT4PXwCbLDKqo..JIzpnS"
+  },
+  {
+    "id": "1784202468535",
+    "email": "premanandabspp@gmail.com",
+    "password": "$2a$10$h5Q9DkBWQPoFeHul2FMIoOZ9xFURf.XVMciVNBQqN4HDGVAgOPAoq"
+  },
+  {
+    "id": "1784206757140",
+    "email": "manjurayol026@gmail.com",
+    "password": "$2a$10$JLV/QKwImczAS..ArmNTK.ZNhsa1IeYN7pUqm/TWa5bmKMIovTMf2"
+  }
+]
